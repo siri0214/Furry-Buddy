@@ -1,0 +1,55 @@
+body{
+    background-image: url("pet-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: pink;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 35px;
+    background-color: #f4eafa;
+}
+
+.brand img{
+    width:150px;
+    height:65px;
+    object-fit: contain;
+    display:block;
+}
+
+.nav-links {
+    display: flex;
+    align-items:center;
+    list-style: none;
+    gap: 25px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b3b50;
+    font-weight:600;
+    transition:color 0.3s;
+}
+
+.nav-links a:hover{
+    color:#b17ac8;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#theme-toggle {
+    border: none;
+    background: #eadcf5;
+    padding: 9px 13px;
+    border-radius:8px;
+    cursor: pointer;
+}
