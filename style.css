@@ -20,10 +20,12 @@ body{
     display:block;
 }
 
-.nav-links {
-    display: flex;
+.nav-links{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
     align-items:center;
-    list-style: none;
+    list-style:none;
     gap: 25px;
     margin:0;
     padding:0;
@@ -52,4 +54,32 @@ body{
     padding: 9px 13px;
     border-radius:8px;
     cursor: pointer;
+}
+body.dark-mode {
+    background-color: #222;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),url("pet-bg.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.dark-mode .navbar {
+    background-color: #302638;
+}
+
+.dark-mode .nav-links a {
+    color: white;
+}
+
+.dark-mode .nav-links a:hover {
+    color: #d6a8ed;
+}
+
+.dark-mode #theme-toggle {
+    background-color: #574461;
+    color: white;
 }
