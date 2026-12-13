@@ -150,3 +150,44 @@ body.dark-mode {
     color: #4b3b50;
     padding: 7px;
 }
+.products {
+    padding: 50px;
+    text-align: center;
+}
+
+.products h2 {
+    color: #8e5ba6;
+    font-size: 30px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+.product-card {
+    background-color: rgba(244, 234, 250, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card h3 {
+    color: #8e5ba6;
+}
+
+.product-card p {
+    color: #4b3b50;
+    font-weight: bold;
+}
+
+.product-card button {
+    background-color: #b17ac8;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}

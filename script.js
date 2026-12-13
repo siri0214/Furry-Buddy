@@ -12,3 +12,35 @@ themeButton.addEventListener("click", function(){
     }
 
 });
+const products = [
+    { name: "Pet Food", price: "₹499" },
+    { name: "Pet Toys", price: "₹199" },
+    { name: "Pet Bed", price: "₹799" },
+    { name: "Pet Shampoo", price: "₹299" },
+    { name: "Food Bowl", price: "₹149" },
+    { name: "Pet Collar", price: "₹249" }
+];
+
+const productList = document.getElementById("product-list");
+
+products.forEach(function(product) {
+    productList.innerHTML += `
+        <div class="product-card">
+            <h3>${product.name}</h3>
+            <p>${product.price}</p>
+            <button>Add to Cart</button>
+        </div>
+    `;
+});
+let cartCount = 0;
+
+const cartDisplay = document.getElementById("cart-count");
+
+const cartButtons = document.querySelectorAll(".product-card button");
+
+cartButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        cartCount++;
+        cartDisplay.textContent = "Cart(" + cartCount + ")";
+    });
+});
