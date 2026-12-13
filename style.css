@@ -191,3 +191,121 @@ body.dark-mode {
     border-radius: 8px;
     cursor: pointer;
 }
+.pricing {
+    padding: 50px;
+    text-align: center;
+}
+
+.pricing h2 {
+    color: #8e5ba6;
+    font-size: 30px;
+}
+
+.pricing table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: rgba(244, 234, 250, 0.9);
+}
+
+.pricing caption {
+    color: #8e5ba6;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.pricing th,
+.pricing td {
+    border: 1px solid #b17ac8;
+    padding: 15px;
+    color: #4b3b50;
+}
+
+.pricing th {
+    background-color: #eadcf5;
+}
+.find-us {
+    padding: 50px;
+    text-align: center;
+}
+
+.find-us h2 {
+    color: #8e5ba6;
+    font-size: 30px;
+}
+
+.find-us p {
+    color: #4b3b50;
+    margin-bottom: 25px;
+}
+
+.find-us iframe {
+    border-radius: 15px;
+}
+.contact {
+    padding: 50px;
+    text-align: center;
+    background-color: rgba(244, 234, 250, 0.85);
+    margin: 30px;
+    border-radius: 15px;
+}
+
+.contact h2 {
+    color: #8e5ba6;
+    font-size: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+    display: block;
+    width: 70%;
+    margin: 15px auto;
+    padding: 12px;
+    border: 1px solid #b17ac8;
+    border-radius: 8px;
+}
+
+.contact textarea {
+    height: 100px;
+}
+
+.contact button {
+    background-color: #b17ac8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact a {
+    color: #8e5ba6;
+}
+.footer {
+    background-color: #f4eafa;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.footer h2 {
+    color: #8e5ba6;
+}
+
+.footer p {
+    color: #4b3b50;
+}
+
+.footer button {
+    background-color: #b17ac8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}

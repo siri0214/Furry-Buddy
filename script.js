@@ -44,3 +44,36 @@ cartButtons.forEach(function(button) {
         cartDisplay.textContent = "Cart(" + cartCount + ")";
     });
 });
+const contactForm = document.getElementById("contact-form");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        alert("Please fill in all fields!");
+    }
+    else {
+        alert("Thank you for contacting FURRY BUDDY!");
+
+        contactForm.reset();
+    }
+
+});
+// Display current year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// Back to Top button
+const topButton = document.getElementById("back-to-top");
+
+topButton.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
