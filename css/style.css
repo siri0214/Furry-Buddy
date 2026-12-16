@@ -308,3 +308,19 @@ body.dark-mode {
     border-radius: 8px;
     cursor: pointer;
 }
+#audio-section,
+#video-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#audio-section audio {
+    width: 80%;
+    max-width: 400px;
+}
+
+#video-section video {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 15px;
+}
