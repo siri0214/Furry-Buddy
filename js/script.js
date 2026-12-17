@@ -40,8 +40,15 @@ const cartButtons = document.querySelectorAll(".product-card button");
 
 cartButtons.forEach(function(button) {
     button.addEventListener("click", function() {
-        cartCount++;
-        cartDisplay.textContent = "Cart(" + cartCount + ")";
+
+        let choice = confirm("Do you want to add this product to your cart?");
+
+        if (choice) {
+            cartCount++;
+            cartDisplay.textContent = "Cart(" + cartCount + ")";
+            alert("Product added to cart!");
+        }
+
     });
 });
 const contactForm = document.getElementById("contact-form");
@@ -76,4 +83,30 @@ topButton.addEventListener("click", function() {
         top: 0,
         behavior: "smooth"
     });
+});
+const bgMusic = document.getElementById("bgMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+musicToggle.addEventListener("click", function () {
+    if (bgMusic.paused) {
+        bgMusic.play();
+        musicToggle.textContent = "Music Off";
+    } else {
+        bgMusic.pause();
+        musicToggle.textContent = "Music On";
+    }
+});
+const petNameBtn = document.getElementById("petNameBtn");
+
+petNameBtn.addEventListener("click", function() {
+
+    let petName = prompt("What is your pet's name?");
+
+    if (petName !== null && petName.trim() !== "") {
+        alert("Hello! Give " + petName + " lots of love!");
+    }
+    else if (petName !== null) {
+        alert("Please enter your pet's name.");
+    }
+
 });

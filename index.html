@@ -6,13 +6,40 @@
         </title>
         <link rel="stylesheet" href="css/style.css">
         <script src="js/script.js" defer></script>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans&family=Playfair+Display&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
         <style>
             body{
                 background-image: url(images/pet-bg.jpeg);
             }
+    
+            .offer-banner {
+                background-color: #d5ccdb;
+                color: #7b4b62;
+                padding: 12px;
+                text-align: center;
+                border-radius: 8px;
+                margin: 15px;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
         </style>
     </head>
     <body>
+        <div class="music-player">
+            <audio id="bgMusic" loop>
+                <source src="audio/pet-music.mp3" type="audio/mp3">
+                Your browser does not support audio.
+            </audio>
+
+            <button id="musicToggle">Music On</button>
+        </div>
+        <div class="offer-banner">
+            <div>Free Delivery</div>
+            <div>Special Discounts</div>
+            <div>Happy Pets, Happy Homes</div>
+        </div>
     <header>
         <nav class="navbar">
             <a href="#logo" class="brand">
@@ -33,7 +60,7 @@
     <section id="home" class="hero">
 
     <div class="hero-content">
-        <h1>Welcome to FURRY BUDDY!</h1>
+        <h1 style="color: #7b4b67;text-align: center;"><i class="fa-solid fa-paw"></i>Welcome to FURRY BUDDY!</h1>
 
         <h2>Everything Your Pet Needs, All in One Place!</h2>
 
@@ -43,6 +70,9 @@
         </p>
 
         <button>Shop Now</button>
+    </div>
+    <div class="hero-image">
+        <img src="images/pets.jpeg" alt="cute pets">
     </div>
 </section>
 <section id="about" class="about">
@@ -54,6 +84,7 @@
         everything your pets need. We believe every pet
         deserves love, care and happiness.
     </p>
+    <button id="petNameBtn">Enter Your pet's Name</button>
 
     <div class="about-content">
 
@@ -79,6 +110,25 @@
             </ol>
         </div>
 
+    </div>
+</section>
+<section class="dashboard">
+    <div class="dashboard-sidebar">
+        <h3>Pet Categories</h3>
+        <p>Dogs</p>
+        <p>Cats</p>
+        <p>Birds</p>
+    </div>
+
+    <div class="dashboard-main">
+        <h2>Pet Care Dashboard</h2>
+        <p>Everything your lovely pets need!</p>
+    </div>
+
+    <div class="dashboard-right">
+        <h3>Pet Care Tips</h3>
+        <p>Feed your pets on time.</p>
+        <p>Keep them healthy and happy.</p>
     </div>
 </section>
 <section id="shop" class="products">
@@ -146,16 +196,17 @@
 </section>
 <section id="video-section">
     <h2> Happy pets</h2>
-    <video controls>
+    <video controls poster="images/pet-poster.jpeg">
         <source src="video/pet-video.mp4"type="video/mp4">
     </video>
 </section>
 <section id="youtube-section">
-    <h2>pet care tips</h2>
-    <iframe  src="https://youtu.be/Tn3lZE0rRBs?si=59i6525rz1EuAj1i"
+    <h2>Pet care tips</h2>
+    <iframe
+        src="https://www.youtube.com/embed/Zb3Wzs2FcFE?si=tpRy9S1vlTq0qEqo"
         title="YouTube video player"
         width="80%" height="300"
-        allowfullscreen=""
+        allowfullscreen
         loading="lazy">
     </iframe>
 </section>
@@ -167,6 +218,7 @@
 
     <iframe
         src="https://www.google.com/maps?q=RGUKT%20Nuzvid&output=embed"
+        title="map showing RGUKT Nuzvid"
         width="80%"
         height="300"
         style="border:0;"
@@ -194,6 +246,9 @@
         <button type="submit">Send Message</button>
 
     </form>
+    <script>
+        console.log("Vist Again");
+    </script>
 
     <p>Email: <a href="mailto:furrybuddy@gmail.com">
         furrybuddy@gmail.com</a></p>
@@ -216,7 +271,21 @@
     </p>
 
     <button id="back-to-top">Back to Top ↑</button>
+    <div class="social-icons">
+    <a href="https://www.instagram.com/">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://www.facebook.com/">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.youtube.com/">
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+</div>
 
 </footer>
+
 </body>
 </html>
